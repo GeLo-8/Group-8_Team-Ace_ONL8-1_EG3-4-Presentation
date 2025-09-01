@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Manufacturing - Benefits</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {margin:0; font-family:"Times New Roman", serif; font-size:14px; color:#2c2c2c;
+      background: linear-gradient(135deg, #8B4513, #DEB887, #F5F5DC, #A0522D); background-size:400% 400%; animation:gradientBG 15s ease infinite;}
+    @keyframes gradientBG {0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+    header {text-align:center; padding:20px; background:darkgreen; color:white;}
+    header h1 {font-size:26px; margin:0; text-shadow:2px 2px 4px #000;}
+    .content-box {background:rgba(255,255,255,0.95); max-width:900px; margin:20px auto; padding:20px; border-radius:15px; box-shadow:0 4px 8px rgba(0,0,0,0.3);}
+    h2 {color:#654321; text-align:center; margin-bottom:20px;}
+    .collapsible {background:#013220; color:white; cursor:pointer; padding:12px; width:100%; border:none; text-align:left; outline:none; font-size:14px; border-radius:8px; margin-bottom:10px; transition:0.3s;}
+    .collapsible:hover {background:#654321;}
+    .content {padding:0 15px; display:none; overflow:hidden; background-color:#f5f5dc; border-radius:8px; margin-bottom:10px;}
+    .navbar {display:flex; justify-content:center; flex-wrap:wrap; margin:40px auto 20px auto; gap:8px;}
+    .navbar a {text-decoration:none; background:#8B4513; color:white; padding:8px 12px; border-radius:6px; transition:0.3s; font-size:12px;}
+    .navbar a:hover {background:#A0522D;}
+    footer {text-align:center; padding:15px; background:darkgreen; color:white; margin:40px auto 0 auto; font-size:13px;}
+    .icon {margin-right:6px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-industry icon"></i> Food Manufacturing</h1>
+  </header>
+
+  <div class="content-box">
+    <h2><i class="fas fa-gift icon"></i> Benefits</h2>
+
+    <button class="collapsible"><i class="fas fa-lightbulb icon"></i> Innovation</button>
+    <div class="content">
+      <p>Knowledge of new farming techniques, technologies, and crop varieties can increase efficiency and productivity.<br>
+      Example: Growing plants without soil or in small spaces.</p>
+    </div>
+
+    <button class="collapsible"><i class="fas fa-shield-alt icon"></i> Food Safety</button>
+    <div class="content">
+      <p>Understanding food safety practices, pest management, and proper chemical handling protects farmers, consumers, and the environment.<br>
+      Example: Safely using pesticides prevents contamination and disease outbreaks.</p>
+    </div>
+
+    <button class="collapsible"><i class="fas fa-briefcase icon"></i> Career Development</button>
+    <div class="content">
+      <p>Keeping up with agricultural trends opens career opportunities in research, technology, and farm management.<br>
+      Example: Using computers to track crops can help secure farming jobs.</p>
+    </div>
+
+  </div>
+
+  <div class="navbar">
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="overview.html"><i class="fas fa-lightbulb"></i> Overview</a>
+    <a href="keypoints.html"><i class="fas fa-list"></i> Key Points</a>
+    <a href="realworld.html"><i class="fas fa-briefcase"></i> Real World</a>
+    <a href="benefits.html"><i class="fas fa-gift"></i> Benefits</a>
+    <a href="issues.html"><i class="fas fa-exclamation-triangle"></i> Issues</a>
+  </div>
+
+  <footer>
+    <p>© 2025 Team Ace AFA Project</p>
+  </footer>
+
+  <script>
+    const coll = document.querySelectorAll(".collapsible");
+    coll.forEach(btn => {
+      btn.addEventListener("click", function() {
+        this.classList.toggle("active");
+        const content = this.nextElementSibling;
+        content.style.display = (content.style.display === "block") ? "none" : "block";
+      });
+    });
+  </script>
+</body>
+</html>
